@@ -4,6 +4,6 @@ https://github.com/lexik/LexikJWTAuthenticationBundle/blob/master/Resources/doc/
 
 Generate the SSH keys :
 
-$ mkdir -p config/jwt # For Symfony3+, no need of the -p option
-$ openssl genrsa -out config/jwt/private.pem -aes256 4096
-$ openssl rsa -pubout -in config/jwt/private.pem -out config/jwt/public.pem
+$ mkdir -p config/jwt # For Symfony3+, no need of the -p option  
+$ openssl genrsa -out config/jwt/private.pem -aes256 4096  
+$ openssl rsa -pubout -in config/jwt/private.pem -out config/jwt/public.pem  
